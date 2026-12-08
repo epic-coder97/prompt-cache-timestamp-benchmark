@@ -1,0 +1,22 @@
+{
+  "run_id": "pce-20261207T1000Z",
+  "checked_utc": "2026-12-07T10:02:51.778Z",
+  "source": "https://opencode.ai/inference/go/v1/usage",
+  "usage": {
+    "rolling": {
+      "status": "ok",
+      "percent": 10,
+      "resetsAt": "2026-12-07T12:10:40.000Z"
+    },
+    "weekly": {
+      "status": "ok",
+      "percent": 4,
+      "resetsAt": "2026-12-14T00:00:00.000Z"
+    },
+    "monthly": {
+      "status": "ok",
+      "percent": 6,
+      "resetsAt": "2026-12-13T04:03:42.000Z"
+    }
+  }
+}

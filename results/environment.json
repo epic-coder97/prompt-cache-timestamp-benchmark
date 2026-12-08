@@ -1,0 +1,80 @@
+{
+  "recorded_utc": "2026-12-07T10:10:00Z",
+  "run_id": "pce-20261207T1000Z",
+  "python": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "D:\\Blog\\prompt-caching-experiment\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "packages": {
+    "openai": "3.65.0",
+    "requests": "2.34.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "pytest": "9.2.0",
+    "tokenizers": "0.23.3",
+    "tiktoken": "0.14.0"
+  },
+  "provider": {
+    "name": "OpenCode Go",
+    "base_url": "https://opencode.ai/inference/go/openai/v1",
+    "model_requested": "deepseek-v4.1-flash",
+    "protocol": "openai-chat-completions",
+    "accounting_mode": "openai_subset",
+    "user_agent": "prompt-caching-research/1.0"
+  },
+  "pricing": {
+    "currency": "USD",
+    "source_url": "https://opencode.ai/console/go#pricing",
+    "model_metadata_url": "https://opencode.ai/inference/go/v1/models",
+    "checked_utc": "2026-12-07",
+    "input_per_million": 0.15,
+    "cached_input_per_million": 0.003,
+    "cache_write_per_million": 0.0,
+    "output_per_million": 0.6,
+    "peak_multiplier": 2.0,
+    "peak_days_utc": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+    ],
+    "peak_windows_utc": [
+      [
+        "01:00",
+        "04:00"
+      ],
+      [
+        "06:00",
+        "10:00"
+      ]
+    ],
+    "monthly_allowance_usd": 100.0,
+    "notes": "DeepSeek V4.1 Flash on OpenCode Go. No separate cache-write charge is published. Peak multiplier is applied to all token rates during the listed UTC windows."
+  },
+  "generation": {
+    "max_tokens": 32,
+    "temperature": 0.0,
+    "stream": true,
+    "thinking": "disabled",
+    "request_timeout_seconds": 120,
+    "max_retries": 0
+  },
+  "document": {
+    "path": "data/reference_document.txt",
+    "sha256": "1a48c6e46fbc34c7567d0ffd4ab5b44798cdbd07df34024c0f455c75b910b98f",
+    "word_count": 9402,
+    "estimated_tokens": 10806
+  },
+  "deepseek_tokenizer": {
+    "path": "data/deepseek_tokenizer.json",
+    "bytes": 6367146,
+    "sha256": "8F9F37CA37FDC4F5FD36D5CF4D3B0E8392EDB4E894FD10CC0D70B4957C8633CF"
+  },
+  "notes": [
+    "Package versions were read from the project virtual environment after the run.",
+    "Provider-reported token counts are authoritative; local tokenizer counts are estimates.",
+    "The DeepSeek tokenizer is downloaded separately and is not committed to the repository."
+  ]
+}

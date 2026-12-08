@@ -1,0 +1,76 @@
+{
+  "experiment": {
+    "name": "prompt-caching-position",
+    "run_id_prefix": "pce",
+    "seed": 20261207,
+    "primary_trials": 20,
+    "warmup_requests_per_condition": 3,
+    "secondary_trials_per_condition": 5,
+    "secondary_conditions": ["unmodified", "mod_05", "mod_50", "mod_95"],
+    "condition_order_seed": 20261207,
+    "timestamp_start_utc": "2026-12-07T09:30:00Z",
+    "timestamp_step_seconds": 420,
+    "output_instruction": "Answer with only the requested value. Do not explain.",
+    "question_order": [
+      "Q001", "Q002", "Q003", "Q004", "Q005",
+      "Q006", "Q007", "Q008", "Q009", "Q010",
+      "Q011", "Q012", "Q013", "Q014", "Q015",
+      "Q016", "Q017", "Q018", "Q019", "Q020"
+    ]
+  },
+  "provider": {
+    "name": "OpenCode Go",
+    "base_url": "https://opencode.ai/inference/go/openai/v1",
+    "models_endpoint": "https://opencode.ai/inference/go/v1/models",
+    "usage_endpoint": "https://opencode.ai/inference/go/v1/usage",
+    "model_requested": "deepseek-v4.1-flash",
+    "protocol": "openai-chat-completions",
+    "api_family": "chat-completions",
+    "accounting_mode": "openai_subset",
+    "user_agent": "prompt-caching-research/1.0",
+    "session_prefix": "pce",
+    "auth_env_var": "OPENCODE_API_KEY",
+    "opencode_cli_path": ""
+  },
+  "generation": {
+    "max_tokens": 32,
+    "temperature": 0.0,
+    "stream": true,
+    "thinking": "disabled",
+    "request_timeout_seconds": 120,
+    "max_retries": 0
+  },
+  "pricing": {
+    "currency": "USD",
+    "source_url": "https://opencode.ai/console/go#pricing",
+    "model_metadata_url": "https://opencode.ai/inference/go/v1/models",
+    "checked_utc": "2026-12-07",
+    "input_per_million": 0.15,
+    "cached_input_per_million": 0.003,
+    "cache_write_per_million": 0.0,
+    "output_per_million": 0.6,
+    "peak_multiplier": 2.0,
+    "peak_days_utc": ["mon", "tue", "wed", "thu", "fri"],
+    "peak_windows_utc": [["01:00", "04:00"], ["06:00", "10:00"]],
+    "monthly_allowance_usd": 100.0,
+    "notes": "DeepSeek V4.1 Flash on OpenCode Go. No separate cache-write charge is published. Peak multiplier is applied to all token rates during the listed UTC windows."
+  },
+  "budget": {
+    "max_estimated_usd": 2.0,
+    "max_fraction_of_monthly_allowance": 0.05,
+    "max_rolling_percent": 90,
+    "max_weekly_percent": 90,
+    "max_monthly_percent": 95,
+    "input_token_margin": 1.15,
+    "retry_allowance_requests": 3
+  },
+  "paths": {
+    "document": "data/reference_document.txt",
+    "document_metadata": "data/document_metadata.json",
+    "questions": "data/questions.json",
+    "tokenizer": "data/deepseek_tokenizer.json",
+    "results": "results",
+    "raw": "results/raw",
+    "figures": "figures"
+  }
+}

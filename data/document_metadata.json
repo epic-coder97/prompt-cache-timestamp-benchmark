@@ -1,0 +1,738 @@
+{
+  "company": "Larkspur Systems",
+  "version": "7.4",
+  "effective": "1 January 2026",
+  "seed": 20261207,
+  "sections": [
+    {
+      "title": "1. Purpose, Scope and How to Use This Handbook",
+      "start": 225,
+      "end": 4196
+    },
+    {
+      "title": "2. Working Hours, Core Collaboration and Overtime",
+      "start": 4197,
+      "end": 8406
+    },
+    {
+      "title": "3. Remote Work, Hybrid Arrangements and Home Office Support",
+      "start": 8407,
+      "end": 12832
+    },
+    {
+      "title": "4. Leave, Time Off and Family Support",
+      "start": 12833,
+      "end": 17916
+    },
+    {
+      "title": "5. Equipment, Home Office Furniture and Reimbursement",
+      "start": 17917,
+      "end": 22060
+    },
+    {
+      "title": "6. Travel, Accommodation and Meals",
+      "start": 22061,
+      "end": 27081
+    },
+    {
+      "title": "7. Expense Limits, Approvals and Corporate Cards",
+      "start": 27082,
+      "end": 30899
+    },
+    {
+      "title": "8. Information Security and Incident Response",
+      "start": 30900,
+      "end": 36403
+    },
+    {
+      "title": "9. Training, Conferences and Professional Development",
+      "start": 36404,
+      "end": 40545
+    },
+    {
+      "title": "10. Internal Support, Service Levels and Escalation",
+      "start": 40546,
+      "end": 44891
+    },
+    {
+      "title": "11. Departmental Policies",
+      "start": 44892,
+      "end": 49813
+    },
+    {
+      "title": "12. Records, Privacy and Retention",
+      "start": 49814,
+      "end": 53142
+    },
+    {
+      "title": "13. Policy Administration, Exceptions and Version History",
+      "start": 53143,
+      "end": 56268
+    }
+  ],
+  "filler_spans": [
+    {
+      "section": "1. Purpose, Scope and How to Use This Handbook",
+      "start": 2588,
+      "end": 2811,
+      "text": "A request that touches policy scope and interpretation is recorded in Helix under reference LS-01001. The department lead reviews the record at the next monthly meeting and confirms whether the decision record is complete."
+    },
+    {
+      "section": "1. Purpose, Scope and How to Use This Handbook",
+      "start": 2812,
+      "end": 3036,
+      "text": "Where a security coordinator believes that the request involves restricted data, they must attach a short note to the service ticket. The note names the policy scope and interpretation owner and the date of the next review."
+    },
+    {
+      "section": "1. Purpose, Scope and How to Use This Handbook",
+      "start": 3037,
+      "end": 3246,
+      "text": "The Facilities team keeps a copy of each exception note in Beacon for two years. Access is limited to the facilities coordinator and to members of the Facilities team who need it to complete the access check."
+    },
+    {
+      "section": "1. Purpose, Scope and How to Use This Handbook",
+      "start": 3247,
+      "end": 3486,
+      "text": "If the review cannot be completed within one calendar month, the People Operations partner sends an exception note to the Finance team. The note explains the delay and the temporary control that applies until the review sheet is approved."
+    },
+    {
+      "section": "1. Purpose, Scope and How to Use This Handbook",
+      "start": 3487,
+      "end": 3724,
+      "text": "Managers should use the Helix service form when they need to change a policy scope and interpretation arrangement. The change takes effect after the finance controller records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "1. Purpose, Scope and How to Use This Handbook",
+      "start": 3725,
+      "end": 3941,
+      "text": "The Programme office reviews policy scope and interpretation reports on a weekly basis. The review looks for missing decision record records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "1. Purpose, Scope and How to Use This Handbook",
+      "start": 3942,
+      "end": 4196,
+      "text": "Employees can ask the Facilities team for help with a policy scope and interpretation question through Harbor. The request should include the relevant control log reference so the department lead can answer without asking for the same information twice."
+    },
+    {
+      "section": "2. Working Hours, Core Collaboration and Overtime",
+      "start": 6616,
+      "end": 6826,
+      "text": "A request that touches working time and scheduling is recorded in Tempo under reference LS-02001. The privacy lead reviews the record at the next monthly meeting and confirms whether the checklist is complete."
+    },
+    {
+      "section": "2. Working Hours, Core Collaboration and Overtime",
+      "start": 6827,
+      "end": 7044,
+      "text": "Where a finance controller believes that the standard route would cause a delay, they must attach a short note to the control log. The note names the working time and scheduling owner and the date of the next review."
+    },
+    {
+      "section": "2. Working Hours, Core Collaboration and Overtime",
+      "start": 7045,
+      "end": 7245,
+      "text": "The IT service team keeps a copy of each control log in Atlas for three years. Access is limited to the facilities coordinator and to members of the IT service team who need it to complete the audit."
+    },
+    {
+      "section": "2. Working Hours, Core Collaboration and Overtime",
+      "start": 7246,
+      "end": 7488,
+      "text": "If the handover cannot be completed within ten business days, the security coordinator sends an exception note to the People Operations team. The note explains the delay and the temporary control that applies until the checklist is approved."
+    },
+    {
+      "section": "2. Working Hours, Core Collaboration and Overtime",
+      "start": 7489,
+      "end": 7720,
+      "text": "Managers should use the Compass travel form when they need to change a working time and scheduling arrangement. The change takes effect after the department lead records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "2. Working Hours, Core Collaboration and Overtime",
+      "start": 7721,
+      "end": 7930,
+      "text": "The Facilities team reviews working time and scheduling reports on a weekly basis. The review looks for missing approval form records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "2. Working Hours, Core Collaboration and Overtime",
+      "start": 7931,
+      "end": 8185,
+      "text": "Employees can ask the Programme office for help with a working time and scheduling question through Harbor. The request should include the relevant service ticket reference so the department lead can answer without asking for the same information twice."
+    },
+    {
+      "section": "2. Working Hours, Core Collaboration and Overtime",
+      "start": 8186,
+      "end": 8406,
+      "text": "When a working time and scheduling decision affects more than one team, the department lead adds the other team's lead to the Compass travel form. The lead has 5 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "3. Remote Work, Hybrid Arrangements and Home Office Support",
+      "start": 11036,
+      "end": 11247,
+      "text": "A request that touches remote and hybrid work is recorded in Harbor under reference LS-03001. The IT service owner reviews the record at the next weekly meeting and confirms whether the control log is complete."
+    },
+    {
+      "section": "3. Remote Work, Hybrid Arrangements and Home Office Support",
+      "start": 11248,
+      "end": 11460,
+      "text": "Where a security coordinator believes that the standard route would cause a delay, they must attach a short note to the checklist. The note names the remote and hybrid work owner and the date of the next review."
+    },
+    {
+      "section": "3. Remote Work, Hybrid Arrangements and Home Office Support",
+      "start": 11461,
+      "end": 11665,
+      "text": "The Facilities team keeps a copy of each exception note in Compass for seven years. Access is limited to the security coordinator and to members of the Facilities team who need it to complete the review."
+    },
+    {
+      "section": "3. Remote Work, Hybrid Arrangements and Home Office Support",
+      "start": 11666,
+      "end": 11916,
+      "text": "If the reconciliation cannot be completed within five business days, the People Operations partner sends an exception note to the Facilities team. The note explains the delay and the temporary control that applies until the review sheet is approved."
+    },
+    {
+      "section": "3. Remote Work, Hybrid Arrangements and Home Office Support",
+      "start": 11917,
+      "end": 12149,
+      "text": "Managers should use the ExpenseDesk claim form when they need to change a remote and hybrid work arrangement. The change takes effect after the finance controller records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "3. Remote Work, Hybrid Arrangements and Home Office Support",
+      "start": 12150,
+      "end": 12361,
+      "text": "The People Operations team reviews remote and hybrid work reports on a annual basis. The review looks for missing approval form records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "3. Remote Work, Hybrid Arrangements and Home Office Support",
+      "start": 12362,
+      "end": 12608,
+      "text": "Employees can ask the Privacy team for help with a remote and hybrid work question through Tempo. The request should include the relevant decision record reference so the IT service owner can answer without asking for the same information twice."
+    },
+    {
+      "section": "3. Remote Work, Hybrid Arrangements and Home Office Support",
+      "start": 12609,
+      "end": 12832,
+      "text": "When a remote and hybrid work decision affects more than one team, the security coordinator adds the other team's lead to the ExpenseDesk claim form. The lead has 3 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "4. Leave, Time Off and Family Support",
+      "start": 15847,
+      "end": 16064,
+      "text": "A request that touches leave planning and coverage is recorded in Helix under reference LS-04001. The privacy lead reviews the record at the next quarterly meeting and confirms whether the service ticket is complete."
+    },
+    {
+      "section": "4. Leave, Time Off and Family Support",
+      "start": 16065,
+      "end": 16284,
+      "text": "Where a facilities coordinator believes that the arrangement affects another team, they must attach a short note to the control log. The note names the leave planning and coverage owner and the date of the next review."
+    },
+    {
+      "section": "4. Leave, Time Off and Family Support",
+      "start": 16285,
+      "end": 16489,
+      "text": "The Finance team keeps a copy of each handover note in Helix for five years. Access is limited to the facilities coordinator and to members of the Finance team who need it to complete the reconciliation."
+    },
+    {
+      "section": "4. Leave, Time Off and Family Support",
+      "start": 16490,
+      "end": 16728,
+      "text": "If the access check cannot be completed within one calendar month, the finance controller sends an exception note to the Finance team. The note explains the delay and the temporary control that applies until the review sheet is approved."
+    },
+    {
+      "section": "4. Leave, Time Off and Family Support",
+      "start": 16729,
+      "end": 16963,
+      "text": "Managers should use the ExpenseDesk claim form when they need to change a leave planning and coverage arrangement. The change takes effect after the department lead records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "4. Leave, Time Off and Family Support",
+      "start": 16964,
+      "end": 17174,
+      "text": "The Privacy team reviews leave planning and coverage reports on a quarterly basis. The review looks for missing exception note records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "4. Leave, Time Off and Family Support",
+      "start": 17175,
+      "end": 17426,
+      "text": "Employees can ask the Finance team for help with a leave planning and coverage question through ExpenseDesk. The request should include the relevant approval form reference so the privacy lead can answer without asking for the same information twice."
+    },
+    {
+      "section": "4. Leave, Time Off and Family Support",
+      "start": 17427,
+      "end": 17654,
+      "text": "When a leave planning and coverage decision affects more than one team, the finance controller adds the other team's lead to the ExpenseDesk claim form. The lead has 10 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "4. Leave, Time Off and Family Support",
+      "start": 17655,
+      "end": 17916,
+      "text": "The programme manager may ask for a second review when the service ticket is incomplete or when the leave planning and coverage falls outside the standard limits. A second review does not change the original deadline unless the Privacy team says so in writing."
+    },
+    {
+      "section": "5. Equipment, Home Office Furniture and Reimbursement",
+      "start": 20207,
+      "end": 20434,
+      "text": "A request that touches equipment claims and asset records is recorded in Harbor under reference LS-05001. The finance controller reviews the record at the next weekly meeting and confirms whether the handover note is complete."
+    },
+    {
+      "section": "5. Equipment, Home Office Furniture and Reimbursement",
+      "start": 20435,
+      "end": 20668,
+      "text": "Where a finance controller believes that the employee works from a different country, they must attach a short note to the decision record. The note names the equipment claims and asset records owner and the date of the next review."
+    },
+    {
+      "section": "5. Equipment, Home Office Furniture and Reimbursement",
+      "start": 20669,
+      "end": 20876,
+      "text": "The Privacy team keeps a copy of each exception note in Harbor for three years. Access is limited to the facilities coordinator and to members of the Privacy team who need it to complete the reconciliation."
+    },
+    {
+      "section": "5. Equipment, Home Office Furniture and Reimbursement",
+      "start": 20877,
+      "end": 21113,
+      "text": "If the reconciliation cannot be completed within one calendar month, the IT service owner sends an exception note to the Security team. The note explains the delay and the temporary control that applies until the checklist is approved."
+    },
+    {
+      "section": "5. Equipment, Home Office Furniture and Reimbursement",
+      "start": 21114,
+      "end": 21351,
+      "text": "Managers should use the Helix service form when they need to change a equipment claims and asset records arrangement. The change takes effect after the department lead records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "5. Equipment, Home Office Furniture and Reimbursement",
+      "start": 21352,
+      "end": 21566,
+      "text": "The Security team reviews equipment claims and asset records reports on a weekly basis. The review looks for missing handover note records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "5. Equipment, Home Office Furniture and Reimbursement",
+      "start": 21567,
+      "end": 21828,
+      "text": "Employees can ask the Facilities team for help with a equipment claims and asset records question through Helix. The request should include the relevant decision record reference so the IT service owner can answer without asking for the same information twice."
+    },
+    {
+      "section": "5. Equipment, Home Office Furniture and Reimbursement",
+      "start": 21829,
+      "end": 22060,
+      "text": "When a equipment claims and asset records decision affects more than one team, the programme manager adds the other team's lead to the policy exception form. The lead has 3 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "6. Travel, Accommodation and Meals",
+      "start": 24968,
+      "end": 25198,
+      "text": "A request that touches travel booking and trip approval is recorded in Harbor under reference LS-06001. The facilities coordinator reviews the record at the next quarterly meeting and confirms whether the control log is complete."
+    },
+    {
+      "section": "6. Travel, Accommodation and Meals",
+      "start": 25199,
+      "end": 25418,
+      "text": "Where a department lead believes that the arrangement affects another team, they must attach a short note to the approval form. The note names the travel booking and trip approval owner and the date of the next review."
+    },
+    {
+      "section": "6. Travel, Accommodation and Meals",
+      "start": 25419,
+      "end": 25624,
+      "text": "The IT service team keeps a copy of each decision record in Atlas for two years. Access is limited to the IT service owner and to members of the IT service team who need it to complete the reconciliation."
+    },
+    {
+      "section": "6. Travel, Accommodation and Meals",
+      "start": 25625,
+      "end": 25859,
+      "text": "If the booking cannot be completed within one calendar month, the security coordinator sends an exception note to the Privacy team. The note explains the delay and the temporary control that applies until the control log is approved."
+    },
+    {
+      "section": "6. Travel, Accommodation and Meals",
+      "start": 25860,
+      "end": 26103,
+      "text": "Managers should use the access request form when they need to change a travel booking and trip approval arrangement. The change takes effect after the facilities coordinator records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "6. Travel, Accommodation and Meals",
+      "start": 26104,
+      "end": 26316,
+      "text": "The Privacy team reviews travel booking and trip approval reports on a monthly basis. The review looks for missing approval form records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "6. Travel, Accommodation and Meals",
+      "start": 26317,
+      "end": 26585,
+      "text": "Employees can ask the People Operations team for help with a travel booking and trip approval question through Atlas. The request should include the relevant handover note reference so the security coordinator can answer without asking for the same information twice."
+    },
+    {
+      "section": "6. Travel, Accommodation and Meals",
+      "start": 26586,
+      "end": 26813,
+      "text": "When a travel booking and trip approval decision affects more than one team, the programme manager adds the other team's lead to the access request form. The lead has 3 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "6. Travel, Accommodation and Meals",
+      "start": 26814,
+      "end": 27081,
+      "text": "The IT service owner may ask for a second review when the handover note is incomplete or when the travel booking and trip approval falls outside the standard limits. A second review does not change the original deadline unless the Facilities team says so in writing."
+    },
+    {
+      "section": "7. Expense Limits, Approvals and Corporate Cards",
+      "start": 29105,
+      "end": 29323,
+      "text": "A request that touches expense review and approval is recorded in Tempo under reference LS-07001. The security coordinator reviews the record at the next monthly meeting and confirms whether the checklist is complete."
+    },
+    {
+      "section": "7. Expense Limits, Approvals and Corporate Cards",
+      "start": 29324,
+      "end": 29546,
+      "text": "Where a programme manager believes that the employee works from a different country, they must attach a short note to the review sheet. The note names the expense review and approval owner and the date of the next review."
+    },
+    {
+      "section": "7. Expense Limits, Approvals and Corporate Cards",
+      "start": 29547,
+      "end": 29747,
+      "text": "The Privacy team keeps a copy of each control log in Harbor for two years. Access is limited to the facilities coordinator and to members of the Privacy team who need it to complete the access check."
+    },
+    {
+      "section": "7. Expense Limits, Approvals and Corporate Cards",
+      "start": 29748,
+      "end": 29975,
+      "text": "If the audit cannot be completed within five business days, the privacy lead sends an exception note to the Privacy team. The note explains the delay and the temporary control that applies until the exception note is approved."
+    },
+    {
+      "section": "7. Expense Limits, Approvals and Corporate Cards",
+      "start": 29976,
+      "end": 30212,
+      "text": "Managers should use the access request form when they need to change a expense review and approval arrangement. The change takes effect after the security coordinator records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "7. Expense Limits, Approvals and Corporate Cards",
+      "start": 30213,
+      "end": 30420,
+      "text": "The Security team reviews expense review and approval reports on a monthly basis. The review looks for missing review sheet records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "7. Expense Limits, Approvals and Corporate Cards",
+      "start": 30421,
+      "end": 30675,
+      "text": "Employees can ask the Facilities team for help with a expense review and approval question through Compass. The request should include the relevant service ticket reference so the department lead can answer without asking for the same information twice."
+    },
+    {
+      "section": "7. Expense Limits, Approvals and Corporate Cards",
+      "start": 30676,
+      "end": 30899,
+      "text": "When a expense review and approval decision affects more than one team, the programme manager adds the other team's lead to the access request form. The lead has 10 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 34012,
+      "end": 34238,
+      "text": "A request that touches security access and incident handling is recorded in Tempo under reference LS-08001. The privacy lead reviews the record at the next quarterly meeting and confirms whether the handover note is complete."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 34239,
+      "end": 34468,
+      "text": "Where a finance controller believes that the standard route would cause a delay, they must attach a short note to the handover note. The note names the security access and incident handling owner and the date of the next review."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 34469,
+      "end": 34686,
+      "text": "The Programme office keeps a copy of each service ticket in ExpenseDesk for five years. Access is limited to the security coordinator and to members of the Programme office who need it to complete the reconciliation."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 34687,
+      "end": 34931,
+      "text": "If the handover cannot be completed within five business days, the facilities coordinator sends an exception note to the Programme office. The note explains the delay and the temporary control that applies until the service ticket is approved."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 34932,
+      "end": 35173,
+      "text": "Managers should use the ExpenseDesk claim form when they need to change a security access and incident handling arrangement. The change takes effect after the privacy lead records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 35174,
+      "end": 35394,
+      "text": "The Programme office reviews security access and incident handling reports on a annual basis. The review looks for missing handover note records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 35395,
+      "end": 35663,
+      "text": "Employees can ask the Programme office for help with a security access and incident handling question through Tempo. The request should include the relevant exception note reference so the security coordinator can answer without asking for the same information twice."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 35664,
+      "end": 35897,
+      "text": "When a security access and incident handling decision affects more than one team, the finance controller adds the other team's lead to the Compass travel form. The lead has 3 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 35898,
+      "end": 36170,
+      "text": "The finance controller may ask for a second review when the approval form is incomplete or when the security access and incident handling falls outside the standard limits. A second review does not change the original deadline unless the Security team says so in writing."
+    },
+    {
+      "section": "8. Information Security and Incident Response",
+      "start": 36171,
+      "end": 36403,
+      "text": "A security access and incident handling exception is valid for 18 months unless the Helix service form names a shorter period. The finance controller must review the exception before it expires and then either renew it or close it."
+    },
+    {
+      "section": "9. Training, Conferences and Professional Development",
+      "start": 38632,
+      "end": 38872,
+      "text": "A request that touches training requests and development planning is recorded in Compass under reference LS-09001. The finance controller reviews the record at the next quarterly meeting and confirms whether the service ticket is complete."
+    },
+    {
+      "section": "9. Training, Conferences and Professional Development",
+      "start": 38873,
+      "end": 39101,
+      "text": "Where a programme manager believes that the usual approver is unavailable, they must attach a short note to the handover note. The note names the training requests and development planning owner and the date of the next review."
+    },
+    {
+      "section": "9. Training, Conferences and Professional Development",
+      "start": 39102,
+      "end": 39310,
+      "text": "The Facilities team keeps a copy of each handover note in Compass for two years. Access is limited to the People Operations partner and to members of the Facilities team who need it to complete the handover."
+    },
+    {
+      "section": "9. Training, Conferences and Professional Development",
+      "start": 39311,
+      "end": 39551,
+      "text": "If the booking cannot be completed within ten business days, the security coordinator sends an exception note to the IT service team. The note explains the delay and the temporary control that applies until the decision record is approved."
+    },
+    {
+      "section": "9. Training, Conferences and Professional Development",
+      "start": 39552,
+      "end": 39806,
+      "text": "Managers should use the ExpenseDesk claim form when they need to change a training requests and development planning arrangement. The change takes effect after the security coordinator records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "9. Training, Conferences and Professional Development",
+      "start": 39807,
+      "end": 40029,
+      "text": "The Finance team reviews training requests and development planning reports on a weekly basis. The review looks for missing service ticket records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "9. Training, Conferences and Professional Development",
+      "start": 40030,
+      "end": 40309,
+      "text": "Employees can ask the People Operations team for help with a training requests and development planning question through Compass. The request should include the relevant service ticket reference so the finance controller can answer without asking for the same information twice."
+    },
+    {
+      "section": "9. Training, Conferences and Professional Development",
+      "start": 40310,
+      "end": 40545,
+      "text": "When a training requests and development planning decision affects more than one team, the department lead adds the other team's lead to the Atlas request form. The lead has 10 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "10. Internal Support, Service Levels and Escalation",
+      "start": 43018,
+      "end": 43245,
+      "text": "A request that touches support requests and service levels is recorded in Atlas under reference LS-10001. The programme manager reviews the record at the next annual meeting and confirms whether the service ticket is complete."
+    },
+    {
+      "section": "10. Internal Support, Service Levels and Escalation",
+      "start": 43246,
+      "end": 43475,
+      "text": "Where a People Operations partner believes that the usual approver is unavailable, they must attach a short note to the handover note. The note names the support requests and service levels owner and the date of the next review."
+    },
+    {
+      "section": "10. Internal Support, Service Levels and Escalation",
+      "start": 43476,
+      "end": 43688,
+      "text": "The IT service team keeps a copy of each handover note in ExpenseDesk for five years. Access is limited to the finance controller and to members of the IT service team who need it to complete the reconciliation."
+    },
+    {
+      "section": "10. Internal Support, Service Levels and Escalation",
+      "start": 43689,
+      "end": 43934,
+      "text": "If the reconciliation cannot be completed within one calendar month, the finance controller sends an exception note to the IT service team. The note explains the delay and the temporary control that applies until the exception note is approved."
+    },
+    {
+      "section": "10. Internal Support, Service Levels and Escalation",
+      "start": 43935,
+      "end": 44187,
+      "text": "Managers should use the ExpenseDesk claim form when they need to change a support requests and service levels arrangement. The change takes effect after the People Operations partner records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "10. Internal Support, Service Levels and Escalation",
+      "start": 44188,
+      "end": 44402,
+      "text": "The Privacy team reviews support requests and service levels reports on a annual basis. The review looks for missing handover note records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "10. Internal Support, Service Levels and Escalation",
+      "start": 44403,
+      "end": 44662,
+      "text": "Employees can ask the Finance team for help with a support requests and service levels question through Compass. The request should include the relevant review sheet reference so the programme manager can answer without asking for the same information twice."
+    },
+    {
+      "section": "10. Internal Support, Service Levels and Escalation",
+      "start": 44663,
+      "end": 44891,
+      "text": "When a support requests and service levels decision affects more than one team, the department lead adds the other team's lead to the Compass travel form. The lead has 3 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 47421,
+      "end": 47649,
+      "text": "A request that touches departmental procedures and handoffs is recorded in Helix under reference LS-11001. The facilities coordinator reviews the record at the next weekly meeting and confirms whether the checklist is complete."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 47650,
+      "end": 47882,
+      "text": "Where a facilities coordinator believes that the standard route would cause a delay, they must attach a short note to the approval form. The note names the departmental procedures and handoffs owner and the date of the next review."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 47883,
+      "end": 48087,
+      "text": "The IT service team keeps a copy of each control log in ExpenseDesk for two years. Access is limited to the facilities coordinator and to members of the IT service team who need it to complete the audit."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 48088,
+      "end": 48326,
+      "text": "If the access check cannot be completed within two business days, the programme manager sends an exception note to the Finance team. The note explains the delay and the temporary control that applies until the service ticket is approved."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 48327,
+      "end": 48572,
+      "text": "Managers should use the Compass travel form when they need to change a departmental procedures and handoffs arrangement. The change takes effect after the security coordinator records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 48573,
+      "end": 48799,
+      "text": "The People Operations team reviews departmental procedures and handoffs reports on a monthly basis. The review looks for missing handover note records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 48800,
+      "end": 49072,
+      "text": "Employees can ask the Security team for help with a departmental procedures and handoffs question through ExpenseDesk. The request should include the relevant exception note reference so the facilities coordinator can answer without asking for the same information twice."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 49073,
+      "end": 49311,
+      "text": "When a departmental procedures and handoffs decision affects more than one team, the People Operations partner adds the other team's lead to the Atlas request form. The lead has 3 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 49312,
+      "end": 49579,
+      "text": "The department lead may ask for a second review when the review sheet is incomplete or when the departmental procedures and handoffs falls outside the standard limits. A second review does not change the original deadline unless the Security team says so in writing."
+    },
+    {
+      "section": "11. Departmental Policies",
+      "start": 49580,
+      "end": 49813,
+      "text": "A departmental procedures and handoffs exception is valid for 18 months unless the ExpenseDesk claim form names a shorter period. The IT service owner must review the exception before it expires and then either renew it or close it."
+    },
+    {
+      "section": "12. Records, Privacy and Retention",
+      "start": 51251,
+      "end": 51483,
+      "text": "A request that touches records management and privacy requests is recorded in Atlas under reference LS-12001. The security coordinator reviews the record at the next monthly meeting and confirms whether the control log is complete."
+    },
+    {
+      "section": "12. Records, Privacy and Retention",
+      "start": 51484,
+      "end": 51706,
+      "text": "Where a department lead believes that the usual approver is unavailable, they must attach a short note to the review sheet. The note names the records management and privacy requests owner and the date of the next review."
+    },
+    {
+      "section": "12. Records, Privacy and Retention",
+      "start": 51707,
+      "end": 51910,
+      "text": "The Privacy team keeps a copy of each service ticket in Compass for five years. Access is limited to the finance controller and to members of the Privacy team who need it to complete the reconciliation."
+    },
+    {
+      "section": "12. Records, Privacy and Retention",
+      "start": 51911,
+      "end": 52155,
+      "text": "If the reconciliation cannot be completed within ten business days, the IT service owner sends an exception note to the Programme office. The note explains the delay and the temporary control that applies until the decision record is approved."
+    },
+    {
+      "section": "12. Records, Privacy and Retention",
+      "start": 52156,
+      "end": 52401,
+      "text": "Managers should use the Atlas request form when they need to change a records management and privacy requests arrangement. The change takes effect after the finance controller records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "12. Records, Privacy and Retention",
+      "start": 52402,
+      "end": 52631,
+      "text": "The People Operations team reviews records management and privacy requests reports on a monthly basis. The review looks for missing approval form records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "12. Records, Privacy and Retention",
+      "start": 52632,
+      "end": 52900,
+      "text": "Employees can ask the People Operations team for help with a records management and privacy requests question through Beacon. The request should include the relevant checklist reference so the IT service owner can answer without asking for the same information twice."
+    },
+    {
+      "section": "12. Records, Privacy and Retention",
+      "start": 52901,
+      "end": 53142,
+      "text": "When a records management and privacy requests decision affects more than one team, the People Operations partner adds the other team's lead to the Helix service form. The lead has 2 business days to comment before the decision is recorded."
+    },
+    {
+      "section": "13. Policy Administration, Exceptions and Version History",
+      "start": 54461,
+      "end": 54683,
+      "text": "A request that touches policy exceptions and review is recorded in Compass under reference LS-13001. The programme manager reviews the record at the next annual meeting and confirms whether the service ticket is complete."
+    },
+    {
+      "section": "13. Policy Administration, Exceptions and Version History",
+      "start": 54684,
+      "end": 54894,
+      "text": "Where a programme manager believes that the usual approver is unavailable, they must attach a short note to the checklist. The note names the policy exceptions and review owner and the date of the next review."
+    },
+    {
+      "section": "13. Policy Administration, Exceptions and Version History",
+      "start": 54895,
+      "end": 55093,
+      "text": "The Security team keeps a copy of each decision record in Atlas for seven years. Access is limited to the programme manager and to members of the Security team who need it to complete the approval."
+    },
+    {
+      "section": "13. Policy Administration, Exceptions and Version History",
+      "start": 55094,
+      "end": 55335,
+      "text": "If the approval cannot be completed within ten business days, the People Operations partner sends an exception note to the Finance team. The note explains the delay and the temporary control that applies until the handover note is approved."
+    },
+    {
+      "section": "13. Policy Administration, Exceptions and Version History",
+      "start": 55336,
+      "end": 55569,
+      "text": "Managers should use the Helix service form when they need to change a policy exceptions and review arrangement. The change takes effect after the programme manager records the approval and the employee receives written confirmation."
+    },
+    {
+      "section": "13. Policy Administration, Exceptions and Version History",
+      "start": 55570,
+      "end": 55787,
+      "text": "The People Operations team reviews policy exceptions and review reports on a weekly basis. The review looks for missing approval form records, repeated exceptions and any pattern that suggests the process is unclear."
+    },
+    {
+      "section": "13. Policy Administration, Exceptions and Version History",
+      "start": 55788,
+      "end": 56046,
+      "text": "Employees can ask the Privacy team for help with a policy exceptions and review question through ExpenseDesk. The request should include the relevant control log reference so the security coordinator can answer without asking for the same information twice."
+    },
+    {
+      "section": "13. Policy Administration, Exceptions and Version History",
+      "start": 56047,
+      "end": 56268,
+      "text": "When a policy exceptions and review decision affects more than one team, the department lead adds the other team's lead to the access request form. The lead has 5 business days to comment before the decision is recorded."
+    }
+  ],
+  "synthetic": true,
+  "path": "data/reference_document.txt",
+  "word_count": 9402,
+  "character_count": 58395,
+  "estimated_tokens": 10806,
+  "tokenizer": "deepseek-tokenizer:deepseek_tokenizer.json",
+  "tokenizer_exact": true,
+  "tokenizer_note": null,
+  "sha256": "1a48c6e46fbc34c7567d0ffd4ab5b44798cdbd07df34024c0f455c75b910b98f"
+}

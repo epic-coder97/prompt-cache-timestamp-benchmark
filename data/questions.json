@@ -1,0 +1,142 @@
+[
+  {
+    "id": "Q001",
+    "question": "How many days of annual leave do employees receive per calendar year?",
+    "expected_answer": "24 days",
+    "accepted_answers": ["24", "24 days", "twenty-four days", "twenty four days"],
+    "source_section": "4. Leave, Time Off and Family Support"
+  },
+  {
+    "id": "Q002",
+    "question": "What is the annual equipment reimbursement limit?",
+    "expected_answer": "500 USD",
+    "accepted_answers": ["500", "$500", "500 USD", "USD 500", "500 dollars", "five hundred dollars"],
+    "source_section": "5. Equipment, Home Office Furniture and Reimbursement"
+  },
+  {
+    "id": "Q003",
+    "question": "What is the standard workweek, in hours?",
+    "expected_answer": "37.5 hours",
+    "accepted_answers": ["37.5", "37.5 hours", "37.5 hrs", "thirty-seven and a half hours"],
+    "source_section": "2. Working Hours, Core Collaboration and Overtime"
+  },
+  {
+    "id": "Q004",
+    "question": "During which hours are core collaboration hours?",
+    "expected_answer": "10:00 to 15:00",
+    "accepted_answers": ["10:00-15:00", "10:00 to 15:00", "10:00–15:00", "10am to 3pm", "10 am to 3 pm", "10:00 until 15:00"],
+    "source_section": "2. Working Hours, Core Collaboration and Overtime"
+  },
+  {
+    "id": "Q005",
+    "question": "How many days per week may employees work remotely?",
+    "expected_answer": "2 days",
+    "accepted_answers": ["2", "2 days", "two days", "up to two days"],
+    "source_section": "3. Remote Work, Hybrid Arrangements and Home Office Support"
+  },
+  {
+    "id": "Q006",
+    "question": "What is the home office stipend, and how often is it available?",
+    "expected_answer": "750 USD every three years",
+    "accepted_answers": ["750 USD every three years", "750 USD every 3 years", "$750 every three years", "$750 every 3 years", "750 every three years", "750 every 3 years"],
+    "source_section": "3. Remote Work, Hybrid Arrangements and Home Office Support"
+  },
+  {
+    "id": "Q007",
+    "question": "How many weeks of paid parental leave does the primary caregiver receive?",
+    "expected_answer": "18 weeks",
+    "accepted_answers": ["18", "18 weeks", "eighteen weeks"],
+    "source_section": "4. Leave, Time Off and Family Support"
+  },
+  {
+    "id": "Q008",
+    "question": "How many days of paid bereavement leave are available for an immediate family member?",
+    "expected_answer": "5 days",
+    "accepted_answers": ["5", "5 days", "five days"],
+    "source_section": "4. Leave, Time Off and Family Support"
+  },
+  {
+    "id": "Q009",
+    "question": "How many days in advance should planned leave be requested?",
+    "expected_answer": "14 days",
+    "accepted_answers": ["14", "14 days", "fourteen days", "at least 14 days"],
+    "source_section": "4. Leave, Time Off and Family Support"
+  },
+  {
+    "id": "Q010",
+    "question": "What is the hotel limit per night in a Tier 1 city?",
+    "expected_answer": "220 USD per night",
+    "accepted_answers": ["220", "220 USD", "$220", "220 USD per night", "$220 per night", "220 dollars per night"],
+    "source_section": "6. Travel, Accommodation and Meals"
+  },
+  {
+    "id": "Q011",
+    "question": "What is the international meal allowance per day?",
+    "expected_answer": "80 USD per day",
+    "accepted_answers": ["80", "80 USD", "$80", "80 USD per day", "$80 per day", "80 dollars per day"],
+    "source_section": "6. Travel, Accommodation and Meals"
+  },
+  {
+    "id": "Q012",
+    "question": "What is the maximum cost of a client dinner per person?",
+    "expected_answer": "120 USD per person",
+    "accepted_answers": ["120", "120 USD", "$120", "120 USD per person", "$120 per person", "120 dollars per person"],
+    "source_section": "7. Expense Limits, Approvals and Corporate Cards"
+  },
+  {
+    "id": "Q013",
+    "question": "Within how many days must a travel expense report be submitted after a trip?",
+    "expected_answer": "30 days",
+    "accepted_answers": ["30", "30 days", "thirty days", "within 30 days"],
+    "source_section": "6. Travel, Accommodation and Meals"
+  },
+  {
+    "id": "Q014",
+    "question": "Within how long must a security incident be reported after discovery?",
+    "expected_answer": "1 hour",
+    "accepted_answers": ["1 hour", "one hour", "within 1 hour", "within one hour", "60 minutes"],
+    "source_section": "8. Information Security and Incident Response"
+  },
+  {
+    "id": "Q015",
+    "question": "What is the minimum password length?",
+    "expected_answer": "16 characters",
+    "accepted_answers": ["16", "16 characters", "sixteen characters", "at least 16 characters"],
+    "source_section": "8. Information Security and Incident Response"
+  },
+  {
+    "id": "Q016",
+    "question": "What is the annual training budget per employee?",
+    "expected_answer": "1,500 USD",
+    "accepted_answers": ["1500", "1500 USD", "$1500", "$1,500", "1,500 USD", "1500 dollars", "fifteen hundred dollars"],
+    "source_section": "9. Training, Conferences and Professional Development"
+  },
+  {
+    "id": "Q017",
+    "question": "What is the first response target for a P1 IT incident?",
+    "expected_answer": "30 minutes",
+    "accepted_answers": ["30 minutes", "30 min", "thirty minutes", "0.5 hours"],
+    "source_section": "10. Internal Support, Service Levels and Escalation"
+  },
+  {
+    "id": "Q018",
+    "question": "How many approvals are required for a code change that reaches the main branch?",
+    "expected_answer": "2 approvals",
+    "accepted_answers": ["2", "2 approvals", "two approvals", "two"],
+    "source_section": "11. Departmental Policies"
+  },
+  {
+    "id": "Q019",
+    "question": "What sales discount percentage requires approval from the sales director?",
+    "expected_answer": "15 percent",
+    "accepted_answers": ["15", "15%", "15 percent", "15 per cent", "above 15 percent", "over 15 percent"],
+    "source_section": "11. Departmental Policies"
+  },
+  {
+    "id": "Q020",
+    "question": "How long are expense records retained?",
+    "expected_answer": "7 years",
+    "accepted_answers": ["7", "7 years", "seven years", "seven"],
+    "source_section": "12. Records, Privacy and Retention"
+  }
+]

@@ -1,0 +1,9 @@
+# Direct dependencies, pinned to the versions used for the recorded run.
+# Installed with: uv pip install --python .venv\Scripts\python.exe -r requirements.txt
+openai==3.65.0
+requests==2.34.2
+matplotlib==3.11.2
+numpy==2.5.5
+pytest==9.2.0
+tokenizers==0.23.3
+tiktoken==0.14.0
